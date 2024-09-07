@@ -3,6 +3,8 @@
 ## Contexto
 En este proyecto se busca apoyar al Fondo de Poblaciones de las Naciones Unidas (UNFPA). La tarea se realizará por medio del análisis de información textual proporcionada por este actor en la forma de opiniones de distintos ciudadanos sobre los Objetivos de Desarrollo Sostenible (ODS) 3, 4 y 5. En esta primera etapa se centrará en la construcción de varios modelos de analítica de textos aplicados al caso.
 
+El trabajo realizado mediante código se puede encontrar en el siguiente [Notebook](https://github.com/Laudarias/BI-Proy1-GProy26/blob/main/Proyecto_1_Etapa_1.ipynb) encontrado en este repositorio.
+
 ## Entendimiento del Negocio y Enfoque Analítico
 |||
 |-|-|
