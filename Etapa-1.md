@@ -84,7 +84,7 @@ Contamos con 3 modelos de clasificación de texto bastante favorables. Todos est
 
 ## Trabajo en Equipo
 
-Dentro de lo que fue la elaboración del proyecto, nuestro compañero Carlos Andres Medina Cardozo decidió avandonar el grupo sobre el medio día del 7 de septiembre de 2024 sin aviso o explicación. Para la elaboración de los 3 modelos entonces la carga terminó repartida de la sigguiente manera:
+Dentro de lo que fue la elaboración del proyecto, nuestro compañero Carlos Andres Medina Cardozo decidió avandonar el grupo sobre el medio día del 7 de septiembre de 2024 sin aviso o explicación. Debido a esto, para la elaboración de los 3 modelos entonces la carga terminó repartida de la siguiente manera:
 * Laura Arias: SVM y Random Forest
 * Juliana Ahumada: Naive Bayes
 
