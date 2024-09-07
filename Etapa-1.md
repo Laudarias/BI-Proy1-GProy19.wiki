@@ -92,13 +92,13 @@ Contamos con 3 modelos de clasificación de texto bastante favorables. Todos est
 
 ### Reuniones
 * Reunión de lanzamiento y planeación
-  * Fecha: Agosto 27.
+  * <ins>Fecha:</ins> Agosto 27.
   * Se revisó el enunciado y se definió la dinámica de trabajo.
 * Reunión de ideación
-  * Fecha: Septiembre 1.
+  * <ins>Fecha:</ins> Septiembre 1.
   * Definición de los modelos a realizar y quién realiza qué tarea.
 * Reuniones de seguimiento
   * De por si no se realizaron reuniones de seguimiento formales, sino que se mantuvo una comunicación constante por medio de un grupo de whatsapp y el compartir de los archivos e información requerida.
 * Reunión de finalización: 
-  * Fecha: Septiembre 7.
+  * <ins>Fecha:</ins> Septiembre 7.
   * Reunión generada a raíz de buscar terminar la entrega en conjunto de la mejor manera posible.
