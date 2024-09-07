@@ -81,14 +81,19 @@ Contamos con 3 modelos de clasificación de texto bastante favorables. Todos est
 | _Empresas de Tecnología_ | Proveedor | Participación en la creación e implementación del modelo, lo que les permite generar ingresos y obtener reputación en el desarrollo de soluciones analíticas para el sector público. | Si el proyecto fracasa o los resultados no son los esperados, puede dañar la reputación de los proveedores o impactar sus contratos futuros con otras entidades gubernamentales. |
 
 ## Trabajo en Equipo
+
+Dentro de lo que fue la elaboración del proyecto, nuestro compañero Carlos Andres Medina Cardozo decidió avandonar el grupo sobre el medio día del 7 de septiembre de 2024 sin aviso o explicación. Para la elaboración de los 3 modelos entonces la carga terminó repartida de la sigguiente manera:
+* Laura Arias: SVM y Random Forest
+* Juliana Ahumada: Naive Bayes
+
 ### Líderes
 **Líder de Proyecto:** Laura Arias
 
-**Líder de Negocio:**
+**Líder de Negocio:** Juliana Ahumada
 
-**Líder de Datos:**
+**Líder de Datos:** Laura Arias
 
-**Líder de Analíticica:**
+**Líder de Analíticica:** Juliana Ahumada
 
 ### Reuniones
 * Reunión de lanzamiento y planeación
