@@ -75,10 +75,10 @@ Contamos con 3 modelos de clasificación de texto bastante favorables. Todos est
 ## Mapa de Actores Relacionado Con el Producto de Datos Creado
 | Rol dentro de la empresa | Tipo de Actor | Beneficio | Riesgo |
 |--------------------------|---------------|-----------|--------|
-| _Fondo de Poblaciones de las Naciones Unidas (UNFPA)_ | Cliente/Financiador |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| _Fondo de Poblaciones de las Naciones Unidas (UNFPA)_ | Cliente/Financiador |Uso más eficiente de los recursos asignados a proyectos de salud, educación y género, al basar las decisiones en datos analíticos precisos y automatizados.  |Si el modelo no entrega resultados de calidad o no es rentable, los financiadores pueden perder confianza en la inversión realizada y en el retorno esperado.  |
+| _Ciudadanos_ | Cliente/Usuario | Mejor atención y políticas de salud más efectivas y adaptadas a las necesidades reales de la población, con base en la interpretación automática de sus opiniones. | Si el modelo analítico tiene un sesgo o mal funcionamiento, las políticas podrían no reflejar las necesidades reales de la población, causando una respuesta inadecuada a las problemáticas de salud. |
+| _Entidades Públicas como el Ministerio de Educación y Ministerios de Igualdad_ | Beneficiado | Mejor comprensión y alineación de las políticas públicas con los ODS 4 (Educación de calidad) y 5 (Igualdad de género), ayudando a focalizar recursos donde más se necesitan. | El riesgo es que el análisis automatizado pueda malinterpretar ciertas opiniones y priorizar mal las necesidades, lo que podría derivar en políticas públicas ineficaces o mal enfocadas. |
+| _Empresas de Tecnología_ | Proveedor | Participación en la creación e implementación del modelo, lo que les permite generar ingresos y obtener reputación en el desarrollo de soluciones analíticas para el sector público. | Si el proyecto fracasa o los resultados no son los esperados, puede dañar la reputación de los proveedores o impactar sus contratos futuros con otras entidades gubernamentales. |
 
 ## Trabajo en Equipo
 ### Líderes
