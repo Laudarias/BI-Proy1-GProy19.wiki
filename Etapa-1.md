@@ -6,11 +6,11 @@ En este proyecto se busca apoyar al Fondo de Poblaciones de las Naciones Unidas 
 ## Entendimiento del Negocio y Enfoque Analítico
 |||
 |-|-|
-| **Oportunidad/Problema Negocio** |  |
-| **Objetivos y criterios de éxito desde el punto de vista del negocio** |  |
-| **Organización y rol dentro de ella que se beneficia con la oportunidad definida** |  |
-| **Impacto que puede tener en Colombia este proyecto** |  |
-| **Enfoque analítico. Descripción de la categoría de análisis (descriptivo, predictivo, etc.) , tipo y tarea de aprendizaje e incluya las técnicas y algoritmos que propone utilizar** |  |
+| **Oportunidad/Problema Negocio** |Dificultad para analizar automáticamente grandes cantidades de datos textuales provenientes de opiniones ciudadanas.  |
+| **Objetivos y criterios de éxito desde el punto de vista del negocio** |Crear un sistema automatizado para relacionar las opiniones ciudadanas con los ODS 3 (salud y bienestar), 4 (educación de calidad) y 5 (igualdad de género). El éxito se mide por la precisión, eficiencia y escalabilidad del modelo.  |
+| **Organización y rol dentro de ella que se beneficia con la oportunidad definida** |Entidades públicas como el UNFPA, ministerios de educación, salud y género. Los ciudadanos también se benefician al ver sus opiniones reflejadas en políticas públicas más efectivas.  |
+| **Impacto que puede tener en Colombia este proyecto** |Este proyecto puede mejorar la toma de decisiones en políticas públicas, al proporcionar una mejor interpretación de las opiniones ciudadanas en áreas críticas como la salud, educación y género. Facilitará el alineamiento de las políticas con los ODS, promoviendo una mejor calidad de vida, igualdad y bienestar. A largo plazo, ayudará a fomentar una mayor participación ciudadana y transparencia en la gestión pública.  |
+| **Enfoque analítico. Descripción de la categoría de análisis (descriptivo, predictivo, etc.) , tipo y tarea de aprendizaje e incluya las técnicas y algoritmos que propone utilizar** |Enfoque descriptivo y predictivo: - Tarea: Clasificación automática de textos en lenguaje natural. - Técnicas y algoritmos: Procesamiento del Lenguaje Natural (PLN) con técnicas de Machine Learning supervisado y no supervisado. Algoritmos como Naive Bayes, Support Vector Machines (SVM), Random Forests y redes neuronales pueden ser utilizados para clasificar y predecir el ODS relacionado. Modelos de topic modeling como LDA (Latent Dirichlet Allocation) para identificar temas principales.  |
 
 ## Entendimiento de los Datos
 ### Estructura
