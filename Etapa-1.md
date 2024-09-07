@@ -5,7 +5,7 @@ En este proyecto se busca apoyar al Fondo de Poblaciones de las Naciones Unidas 
 
 ## Entendimiento del Negocio y Enfoque Analítico
 |||
-|-|-|
+
 | **Oportunidad/Problema Negocio** |Dificultad para analizar automáticamente grandes cantidades de datos textuales provenientes de opiniones ciudadanas.  |
 | **Objetivos y criterios de éxito desde el punto de vista del negocio** |Crear un sistema automatizado para relacionar las opiniones ciudadanas con los ODS 3 (salud y bienestar), 4 (educación de calidad) y 5 (igualdad de género). El éxito se mide por la precisión, eficiencia y escalabilidad del modelo.  |
 | **Organización y rol dentro de ella que se beneficia con la oportunidad definida** |Entidades públicas como el UNFPA, ministerios de educación, salud y género. Los ciudadanos también se benefician al ver sus opiniones reflejadas en políticas públicas más efectivas.  |
