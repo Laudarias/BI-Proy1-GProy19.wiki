@@ -72,7 +72,7 @@ La anterior imagen ilustra las métricas de rendimiento del modelo. Se observa c
 ## Resultados
 Luego de realizar todo el proceso anterior y construir los 3 modelos propuestos para atender la situación expuesta, llegamos a los siguientes resultados:
 
-Contamos con 3 modelos de clasificación de texto bastante favorables. Todos estos, al ser construidos a partir del mismo conjunto de datos y el mismo procesamiento de los mismos, cuentan con la misma base. Ergo, podemos realizar una recomendación de modelo informada a las entidades relacionadas. Contando con una precisión del 100%, recomendamos el uso del modelo SVM construido para alcanzar los objetivos propuestos.
+Contamos con 3 modelos de clasificación de texto bastante favorables. Todos estos, al ser construidos a partir del mismo conjunto de datos y el mismo procesamiento de los mismos, cuentan con la misma base. Ergo, podemos realizar una recomendación de modelo informada a las entidades relacionadas. Contando con una precisión del 100%, sería instintivo seleccionar el modelo SVM como el indicado. Sin embargo, señalamos que esta "pefectitud" en la predicción de los datos podría indicar un posible sobre ajuste recomendamos el uso del modelo Naive Bayes construido para alcanzar los objetivos propuestos.
 
 ## Mapa de Actores Relacionado Con el Producto de Datos Creado
 | Rol dentro de la empresa | Tipo de Actor | Beneficio | Riesgo |
